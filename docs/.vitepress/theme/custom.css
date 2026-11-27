@@ -1,0 +1,298 @@
+/* Colours inspired by the tennis landing page reference. */
+:root {
+  --vp-c-brand-1: #245046;
+  --vp-c-brand-2: #163c33;
+  --vp-c-brand-3: #245046;
+  --vp-c-brand-soft: #edf5f1;
+  --vp-c-text-1: #203e36;
+  --vp-c-text-2: #53625c;
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-soft: #f1f8f5;
+  --vp-c-divider: #dce5df;
+  --vp-font-family-base: Arial, Helvetica, sans-serif;
+  --vp-home-hero-name-color: #245046;
+  --vp-button-brand-bg: #e4f36a;
+  --vp-button-brand-border: #e4f36a;
+  --vp-button-brand-text: #203e36;
+  --vp-button-brand-hover-bg: #d3e451;
+  --vp-button-brand-hover-border: #d3e451;
+  --vp-button-brand-hover-text: #203e36;
+  --vp-button-alt-bg: #245046;
+  --vp-button-alt-text: #ffffff;
+  --vp-button-alt-hover-bg: #163c33;
+  --vp-button-alt-hover-text: #ffffff;
+}
+
+.VPNavBarTitle .title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+/* Keep VitePress's home layout and reshape its hero with plain CSS. */
+.VPHome {
+  margin-bottom: 0;
+  padding-bottom: 4rem;
+}
+
+.VPHome .VPHomeHero {
+  margin-top: 0;
+  padding: 3rem 1.5rem 4rem;
+}
+
+.VPHome .VPHomeHero .container {
+  gap: 2.5rem;
+}
+
+.VPHome .VPHomeHero .main {
+  order: 1;
+  width: 100%;
+  max-width: none;
+}
+
+.VPHome .VPHomeHero .name {
+  margin: 0 auto 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.VPHome .VPHomeHero .text {
+  max-width: 9ch;
+  margin: auto;
+  font-size: 3.5rem;
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.065em;
+}
+
+.VPHome .VPHomeHero .tagline {
+  max-width: 27rem;
+  padding-top: 1.5rem;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.VPHome .VPHomeHero .image {
+  order: 2;
+  margin: 0;
+}
+
+.VPHome .VPHomeHero .image-container {
+  display: block;
+  width: 100%;
+  max-width: 22rem;
+  height: auto;
+  transform: none;
+}
+
+.VPHome .VPHomeHero .image-bg {
+  display: none;
+}
+
+.VPHome .VPHomeHero .image-src {
+  position: static;
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  border-radius: 0 0 50% 50%;
+  transform: none;
+}
+
+.VPHomeHero .VPButton {
+  padding: 0.2rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* A mint introduction band, followed by links to the four guides. */
+.VPHome .vp-doc {
+  max-width: 1280px;
+  padding: 0 1.5rem;
+}
+
+.intro-band {
+  display: grid;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 1.5rem;
+  background: var(--vp-c-bg-soft);
+}
+
+.intro-band .wall-illustration {
+  display: block;
+  width: 100%;
+  max-width: 18rem;
+  margin: auto;
+  border-radius: 50% 50% 0 0;
+}
+
+.vp-doc .eyebrow {
+  width: fit-content;
+  margin: 0 0 1rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 2rem;
+  background: #ffffff;
+  color: var(--vp-c-brand-1);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.VPHome .vp-doc h2 {
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 0;
+  font-size: 2.25rem;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.055em;
+}
+
+.guides-section {
+  padding: 4rem 0 0;
+}
+
+.guides-section .eyebrow {
+  background: var(--vp-c-bg-soft);
+}
+
+.guide-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.vp-doc .guide-card {
+  display: block;
+  padding: 1.75rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 0.75rem;
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+}
+
+.vp-doc .guide-card:hover {
+  border-color: var(--vp-c-brand-1);
+  background: var(--vp-c-bg-soft);
+}
+
+.vp-doc .guide-card h3 {
+  margin: 0;
+  font-size: 1.375rem;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+
+.vp-doc .guide-card p {
+  margin: 0.75rem 0 1.25rem;
+  color: var(--vp-c-text-2);
+}
+
+.guide-card .guide-link {
+  display: inline-block;
+  padding: 0.35rem 0.8rem;
+  border-radius: 2rem;
+  background: #e4f36a;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* Use the same clean type and colours on the reading pages. */
+.vp-doc h1 {
+  font-size: 2.75rem;
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.055em;
+}
+
+.vp-doc h1 .header-anchor {
+  font-size: 1.5rem;
+}
+
+.vp-doc h2 {
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: -0.04em;
+}
+
+.vp-doc p,
+.vp-doc li {
+  line-height: 1.8;
+}
+
+.VPFooter {
+  background: var(--vp-c-bg-soft);
+}
+
+.VPFooter .message,
+.VPFooter .copyright {
+  font-size: 0.875rem;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--vp-c-brand-1);
+  outline-offset: 4px;
+}
+
+/* Two guide columns when the screen has enough room. */
+@media (min-width: 48rem) {
+  .guide-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .intro-band {
+    padding: 3rem;
+  }
+}
+
+/* Side-by-side hero and introduction on desktop. */
+@media (min-width: 60rem) {
+  .VPHome .VPHomeHero {
+    padding: 3.5rem 4rem 4.5rem;
+  }
+
+  .VPHome .VPHomeHero .container {
+    align-items: center;
+    gap: 4rem;
+  }
+
+  .VPHome .VPHomeHero .main {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .VPHome .VPHomeHero .name,
+  .VPHome .VPHomeHero .text {
+    margin-left: 0;
+  }
+
+  .VPHome .VPHomeHero .text {
+    font-size: 5rem;
+  }
+
+  .VPHome .VPHomeHero .image {
+    flex: 1;
+    max-width: 24rem;
+  }
+
+  .VPHome .VPHomeHero .image-container {
+    max-width: none;
+  }
+
+  .VPHome .vp-doc {
+    padding: 0 4rem;
+  }
+
+  .intro-band {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+  }
+}
