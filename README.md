@@ -22,10 +22,5 @@ Chalk & Stone is a five-page beginner's guide to indoor bouldering. It covers pl
 | Gym Etiquette | `docs/gym-etiquette.md` | `doc` |
 
 
-## References
-
-- MTM6407 Week 11 slides and GTA VI Launch Notebook classroom guide
-- [VitePress home layout](https://vuejs.github.io/vitepress/v1/reference/default-theme-home-page)
-- [VitePress deployment](https://vuejs.github.io/vitepress/v1/guide/deploy)
+## Visual Inspiration:
 - [Visual style inspiration: Tennis Landing Page Design by Obayedul Islam for Growmelab](https://dribbble.com/shots/26430165-Tennis-Landing-Page-Design)
-- Climbing references are linked in the relevant pages.
